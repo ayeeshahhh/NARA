@@ -1,0 +1,245 @@
+{
+    "nav_locked": false,
+    "activities_read": false,
+    "custom_modules": [
+        {
+            "slug": "custom-fauna-8881",
+            "title": "FAUNA",
+            "desc": "belajar mengenai fauna",
+            "items": [
+                {
+                    "type": "color",
+                    "name": "kupu kupu",
+                    "color": "#4CAF50",
+                    "image_url": ""
+                },
+                {
+                    "type": "color",
+                    "name": "rubah",
+                    "color": "#FF9800",
+                    "image_url": ""
+                }
+            ]
+        }
+    ],
+    "accounts": {
+        "dindanisa.fakhrun01@gmail.com": {
+            "nama": "Siti Fakhrun Nisa",
+            "inisial": "SF",
+            "peran": "Siswa",
+            "kelas": "c1",
+            "jenjang": "Siswa · c1",
+            "email": "dindanisa.fakhrun01@gmail.com",
+            "telepon": "081260250858",
+            "sandi": "siti123",
+            "poin": 0,
+            "materi": 4,
+            "kuis": 0,
+            "target_bintang": 100
+        },
+        "suci@gmail.com": {
+            "nama": "suci wulandari",
+            "inisial": "SW",
+            "peran": "Siswa",
+            "kelas": "c1",
+            "jenjang": "Siswa · c1",
+            "email": "suci@gmail.com",
+            "telepon": "088888888",
+            "sandi": "suci123",
+            "poin": 0,
+            "materi": 4,
+            "kuis": 0,
+            "target_bintang": 100
+        },
+        "dira@gmail.com": {
+            "nama": "dira",
+            "inisial": "DI",
+            "peran": "Siswa",
+            "kelas": "4 A",
+            "jenjang": "Siswa · 4 A",
+            "email": "dira@gmail.com",
+            "telepon": "08372987788",
+            "sandi": "dira123",
+            "poin": 58,
+            "materi": 4,
+            "kuis": 2,
+            "target_bintang": 100
+        },
+        "orangtua@gmail.com": {
+            "nama": "Orang Tua",
+            "inisial": "OT",
+            "peran": "Orang Tua",
+            "kelas": "",
+            "jenjang": "Wali Murid / Orang Tua",
+            "email": "orangtua@gmail.com",
+            "telepon": "098654748",
+            "sandi": "orangtua123",
+            "poin": 0,
+            "materi": 4,
+            "kuis": 0,
+            "target_bintang": 100,
+            "linked_student_email": "siswa@gmail.com"
+        },
+        "ortuzaky@gmail.com": {
+            "nama": "zaky",
+            "inisial": "ZA",
+            "peran": "Orang Tua",
+            "kelas": "",
+            "jenjang": "Wali dari zaky",
+            "email": "ortuzaky@gmail.com",
+            "telepon": "563426",
+            "sandi": "ortuzaky123",
+            "poin": 0,
+            "materi": 4,
+            "kuis": 0,
+            "target_bintang": 100,
+            "linked_student_email": ""
+        },
+        "zaky@gmail.com": {
+            "nama": "zaky",
+            "inisial": "ZA",
+            "peran": "Siswa",
+            "kelas": "4 A",
+            "jenjang": "Siswa · 4 A",
+            "email": "zaky@gmail.com",
+            "telepon": "868564",
+            "sandi": "zaky123",
+            "poin": 50,
+            "materi": 4,
+            "kuis": 2,
+            "target_bintang": 100,
+            "linked_student_email": ""
+        },
+        "faisal@gmail.com": {
+            "nama": "faisal",
+            "inisial": "FA",
+            "peran": "Siswa",
+            "kelas": "3C",
+            "jenjang": "Siswa · 3C",
+            "email": "faisal@gmail.com",
+            "telepon": "553765386",
+            "sandi": "faisal123",
+            "poin": 75,
+            "materi": 4,
+            "kuis": 3,
+            "target_bintang": 100,
+            "linked_student_email": ""
+        },
+        "syahid@gmail.com": {
+            "nama": "faisal",
+            "inisial": "FA",
+            "peran": "Orang Tua",
+            "kelas": "",
+            "jenjang": "Wali dari faisal",
+            "email": "syahid@gmail.com",
+            "telepon": "7348465795",
+            "sandi": "syahid123",
+            "poin": 0,
+            "materi": 4,
+            "kuis": 0,
+            "target_bintang": 100,
+            "linked_student_email": "faisal@gmail.com"
+        },
+        "trioscantik01@gmail.com": {
+            "nama": "trios",
+            "inisial": "TR",
+            "peran": "Siswa",
+            "kelas": "3 C",
+            "jenjang": "Siswa · 3 C",
+            "email": "trioscantik01@gmail.com",
+            "telepon": "39817498412794",
+            "sandi": "trios123",
+            "poin": 0,
+            "materi": 4,
+            "kuis": 0,
+            "target_bintang": 100,
+            "linked_student_email": ""
+        },
+        "niyalubisss@gmail.com": {
+            "nama": "niyayy",
+            "inisial": "NI",
+            "peran": "Siswa",
+            "kelas": "3C",
+            "jenjang": "Siswa · 3C",
+            "email": "niyalubisss@gmail.com",
+            "telepon": "64284845487",
+            "sandi": "niya123",
+            "poin": 0,
+            "materi": 4,
+            "kuis": 0,
+            "target_bintang": 100,
+            "linked_student_email": ""
+        }
+    },
+    "student_progress_by_email": {
+        "siswa@gmail.com": {
+            "mengenal-hewan:0": true,
+            "mengenal-hewan:1": true,
+            "mengenal-hewan:2": true,
+            "menulis-kata:2": true,
+            "menebak-warna:0": true,
+            "menebak-warna:1": true,
+            "menebak-warna:2": true,
+            "melengkapi-huruf:0": true,
+            "melengkapi-huruf:1": true,
+            "melengkapi-huruf:2": true
+        },
+        "suci@gmail.com": [],
+        "dira@gmail.com": {
+            "melengkapi-huruf:0": true,
+            "melengkapi-huruf:1": true,
+            "melengkapi-huruf:2": true,
+            "menebak-warna:0": true,
+            "menebak-warna:1": true,
+            "menebak-warna:2": true,
+            "mengenal-hewan:0": true
+        },
+        "zaky@gmail.com": {
+            "menulis-kata:0": true,
+            "menulis-kata:1": true,
+            "menulis-kata:2": true,
+            "menebak-warna:0": true,
+            "menebak-warna:1": true,
+            "menebak-warna:2": true
+        },
+        "faisal@gmail.com": {
+            "melengkapi-huruf:0": true,
+            "melengkapi-huruf:1": true,
+            "melengkapi-huruf:2": true,
+            "menulis-kata:0": true,
+            "menulis-kata:1": true,
+            "menulis-kata:2": true,
+            "mengenal-hewan:0": true,
+            "mengenal-hewan:1": true,
+            "mengenal-hewan:2": true
+        },
+        "trioscantik01@gmail.com": [],
+        "niyalubisss@gmail.com": []
+    },
+    "deleted_students": [],
+    "student_progress": {
+        "mengenal-hewan:0": true,
+        "mengenal-hewan:1": true,
+        "mengenal-hewan:2": true,
+        "menulis-kata:2": true,
+        "menebak-warna:0": true,
+        "menebak-warna:1": true,
+        "menebak-warna:2": true,
+        "melengkapi-huruf:0": true,
+        "melengkapi-huruf:1": true,
+        "melengkapi-huruf:2": true
+    },
+    "student_profile": {
+        "nama": "Siti Fakhrun Nisa",
+        "inisial": "SF",
+        "jenjang": "Siswa · c1"
+    },
+    "parent_links": {
+        "orangtua@gmail.com": [
+            "siswa@gmail.com"
+        ],
+        "syahid@gmail.com": [
+            "faisal@gmail.com"
+        ]
+    }
+}

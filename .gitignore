@@ -1,0 +1,2 @@
+# Kredensial pengirim Gmail lokal (gunakan includes/mail_config.example.php sebagai template)
+includes/mail_config.php
